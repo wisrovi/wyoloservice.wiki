@@ -14,4 +14,7 @@ Worker:
 API:
 ![image](https://github.com/user-attachments/assets/02f1d945-995d-4246-966a-2f93e4e3d501)
 
+![image](https://github.com/user-attachments/assets/d95d4e34-2c71-49c7-9906-37f272dfdc7f)
+
+
 ![imagen-removebg-preview_6_-removebg-preview](https://github.com/user-attachments/assets/4bbee319-d622-4cd6-aaad-8df2060c32df)
