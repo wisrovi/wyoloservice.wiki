@@ -5,3 +5,13 @@ Un esquema de funcionamiento es:
 Un ejemplo del config explicado:
 
 ![image](https://github.com/user-attachments/assets/c8da3b40-ca23-4a78-888b-e78c9a60d279)
+
+Worker:
+
+![image](https://github.com/user-attachments/assets/ee00a6e4-da7b-4456-8328-7a4fc990c28b)
+
+
+API:
+![image](https://github.com/user-attachments/assets/02f1d945-995d-4246-966a-2f93e4e3d501)
+
+![imagen-removebg-preview_6_-removebg-preview](https://github.com/user-attachments/assets/4bbee319-d622-4cd6-aaad-8df2060c32df)
