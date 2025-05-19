@@ -1,7 +1,21 @@
 # These commands must be run inside the container:
 
 ```
-mkdir -p /samba_4090/
-echo "Montando /samba_4090/..."
-mount -t cifs //192.168.1.44/intercambio_ia /samba_4090/ -o username=ecapture,password=eCapture22$,port=445,file_mode=0777,dir_mode=0777,iocharset=utf8
+mkdir -p /<new_folder_inside_worker>/
+echo "Montando /<new_folder_inside_worker>/..."
+mount -t cifs //<host_ip>/<folder> /<new_folder_inside_worker>/ -o username=<user>,password=<password>,port=<port>,file_mode=0777,dir_mode=0777,iocharset=utf8
 ```
+
+
+391 / 5.000
+Replace for Samba:
+
+`<host_ip>`: with the server's IP or DNS
+`<folder>`: with the folder the server shares and contains the data
+`<user>`: Samba user
+`<password>`: Samba password
+`<port>`: Samba port
+
+Replace to create a folder inside the worker that will contain the data shared by the server:
+
+`<new_folder_inside_worker>`: with the folder you want to create
